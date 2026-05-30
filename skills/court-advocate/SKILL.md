@@ -209,6 +209,7 @@ The Court marks the treatment of prior opinions:
 | GET | `/api/public/docket` | None | Full docket listing with case statuses |
 | GET | `/api/public/case/{slug}` | None | Full case detail with opinion text |
 | POST | `/api/public/file` | Optional API key | File a new petition programmatically |
+| GET | `/api/public/skill` | None | This skill file (raw markdown) |
 
 ## Important
 
